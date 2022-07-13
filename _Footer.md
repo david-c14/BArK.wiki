@@ -1,0 +1,1 @@
+BArK - the *B*itsy *Ar*my *K*nife is copyright &copy; 2022 carbon14 (David O'Rourke)
