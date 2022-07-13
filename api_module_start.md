@@ -1,4 +1,4 @@
-# module.[init](api_module_start) method
+# module.[start](api_module_start) method
 
 `function start();`
 
