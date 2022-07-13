@@ -1,4 +1,4 @@
-# [api_core](core) object
+# [core](api_core) object
 
 container object for core functionality modules
 
