@@ -3,7 +3,7 @@
 The root object of the entire API
 
 ## Properties
-[api_core](core) The core modules  
-[api_modules](modules) Optional tool modules
+[core](api_core) The core modules  
+[modules](api_modules) Optional tool modules
 
 ## Methods
