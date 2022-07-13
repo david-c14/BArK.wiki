@@ -1,11 +1,5 @@
 # [BArK](api).[core](api_core).[game](api_core_game).[games](api_core_games) object
 
-## Parent
-
-[BArK.core.games](api_core_games)
-
-##
-
 A collection of games currently imported into BArK
 
 ## Properties
