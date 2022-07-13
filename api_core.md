@@ -2,10 +2,6 @@
 
 container object for core functionality modules
 
-## Parent 
-
-[BArK](api)
-
 ## Properties
 
 [game](api_core_game) Module with internal game models  
