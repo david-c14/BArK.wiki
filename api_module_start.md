@@ -3,11 +3,12 @@
 `function start();`
 
 ## Parent
-[BArK.core.game](BArK.core.game)  
-[BArK.core.parser](BArK.core.parser)  
-[BArK.core.renderer](BArK.core.renderer)  
-[BArK.core.ui](BArK.core.ui)  
-[BArK.core.writer](BArK.core.writer)  
+[BArK.core.game](api_core_game)  
+[BArK.core.parser](api_core_parser)  
+[BArK.core.renderer](api_core_renderer)  
+[BArK.core.ui](api_core_ui)  
+[BArK.core.writer](api_core_writer)  
+All optional modules
 
 This method is called to start a module during startup, after all core modules have been initialised
 A module developer should *not* call this method.  
