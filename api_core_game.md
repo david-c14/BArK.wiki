@@ -2,10 +2,6 @@
 
 The core functionality for the bitsy game object models
 
-## Parent
-
-[Bark.core](api_core)
-
 ## Properties
 
 [games](api_core_game_games) Collection of games  
