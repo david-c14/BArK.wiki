@@ -14,5 +14,5 @@ A collection of games currently imported into BArK
 
 ## Methods
 
-[add](api_core_game_games_add) Add a game to the collection
+[add](api_core_game_games_add) Add a game to the collection  
 [game](api_core_game_games_game) Select a game from the collection
