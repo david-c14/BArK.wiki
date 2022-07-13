@@ -1,4 +1,4 @@
-# [BArK](api).[core](api_core).[start](api_core_start) method
+# [BArK](apio).[core](apio_core).[start](apim_core_start) method
 
 `function start()`
 
