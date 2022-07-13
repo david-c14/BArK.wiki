@@ -1,4 +1,4 @@
-# [core](api_core) object
+# [BArK](api).[core](api_core) object
 
 container object for core functionality modules
 
