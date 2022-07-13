@@ -10,6 +10,8 @@
 [BArK.core.writer](api_core_writer)  
 All optional modules
 
+##
+
 This method is called to start a module during startup, after all core modules have been initialised
 A module developer should *not* call this method.  
 
