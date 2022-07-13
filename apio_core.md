@@ -12,5 +12,5 @@ container object for core functionality modules
 
 ## Methods
 
-[start](apio_core_start) Method used to initialise BArK when the page is loaded.
+[start](apim_core_start) Method used to initialise BArK when the page is loaded.
 
