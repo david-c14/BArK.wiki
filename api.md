@@ -1,4 +1,4 @@
-# BArK object
+# [BArK](api) object
 
 The root object of the entire API
 
