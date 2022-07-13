@@ -1,3 +1,3 @@
 Welcome to the BArK wiki!
 
-[API](api)
+[API](api_o)
