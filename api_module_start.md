@@ -1,6 +1,6 @@
 # module.[start](api_module_start) method
 
-`function start();`
+`function start()`
 
 ## Parent
 [BArK.core.game](api_core_game)  
