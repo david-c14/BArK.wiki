@@ -8,12 +8,12 @@ The core functionality for the bitsy game object models
 
 ## Properties
 
-[games](api_core_game_games) Collection of games
-[majorVersion](api_module_majorVersion) Major version number of the BArK.core.game module
-[minorVersion](api_module_minorVersion) Minor version number of the BArK.core.game module
-[name](api_module_name) Name of the BArK.core.game module 
+[games](api_core_game_games) Collection of games  
+[majorVersion](api_module_majorVersion) Major version number of the BArK.core.game module  
+[minorVersion](api_module_minorVersion) Minor version number of the BArK.core.game module  
+[name](api_module_name) Name of the BArK.core.game module   
 
 ## Methods
 
-[init](api_module_init) Module Initialisation method
+[init](api_module_init) Module Initialisation method  
 [start](api_module_start) Module Start method
