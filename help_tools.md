@@ -7,5 +7,5 @@
 |Game File|Downloading the whole game html|Game|
 |Preview Game|Run the game in a window in BArK|Game|
 |Edit Animation|Edit the content and number of frames in a tile, item or sprite|Tile, Sprite or Item|
-|One-directional Stairway|Create a simple diagonal movement path|Room|
-|Two-directional Stairway|Create a complex dialog movement path allowing movement in both directions|Room|
+|[One-directional Stairway](help_module_stairs_stairway)|Create a simple diagonal movement path|Room|
+|[Two-directional Stairway](help_module_stairs_stairway)|Create a complex dialog movement path allowing movement in both directions|Room|
